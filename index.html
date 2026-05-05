@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Tornike Khutsishvili">
+    <meta name="description" content="Movies Application, movies search, movies omdb">
+
+    <title>Movies Search</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎬 Movie Search</h1>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search movie..." />
+        <button type="button" id="searchBtn">Search</button>
+      </div>
+
+      <div id="pagination"></div>
+
+      <div id="moviesContainer" class="movies"></div>
+    </div>
+
+
+    <!-- scripts -->
+    <script type="module" src="script.js" async></script>
+  </body>
+</html>

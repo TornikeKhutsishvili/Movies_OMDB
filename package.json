@@ -1,0 +1,18 @@
+{
+  "name": "movie_omdb",
+  "version": "1.0.0",
+  "description": "Movies App",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "Tornike Khutsishvili",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "vite": "^8.0.10"
+  }
+}
